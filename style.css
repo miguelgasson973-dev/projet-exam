@@ -1,1 +1,2 @@
-body{background-color:lightblue;}
+body{background-color:"yellow";}
+button{background-color:"red"; color:"white"; padding:10px; border:none; cursor:pointer;}
